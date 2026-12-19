@@ -3,6 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700;800&display=swap" rel="stylesheet">
     <title>ai100dohype — Motion Picker & Prompt Builder</title>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
     <style>
@@ -515,6 +518,228 @@
           width: 100%;
         }
       }
+
+      /* Cross-site link */
+      .catalog-link {
+        background: rgba(56, 189, 248, 0.16);
+        border: 1px solid rgba(56, 189, 248, 0.4);
+        color: #7dd3fc;
+        text-decoration: none;
+        font-size: 13px;
+        padding: 8px 13px;
+        border-radius: 10px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        white-space: nowrap;
+        flex: 0 0 auto;
+        transition: all 0.16s ease;
+      }
+      .catalog-link:hover {
+        background: rgba(56, 189, 248, 0.28);
+        color: #fff;
+      }
+
+      /* Skill preview stage */
+      .stage.skill-stage {
+        background: radial-gradient(circle at 20% 20%, #1c2438 0%, #0d1018 75%);
+        padding: 16px;
+      }
+      .sk-card-viz {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        text-align: center;
+      }
+      .sk-pill {
+        font-size: 11px;
+        font-weight: 800;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: rgba(242, 92, 42, 0.2);
+        border: 1px solid rgba(242, 92, 42, 0.45);
+        color: #ffb199;
+        letter-spacing: 0.04em;
+      }
+      .sk-big {
+        font-size: 20px;
+        font-weight: 800;
+        color: #fff;
+        line-height: 1.2;
+      }
+      .sk-sub {
+        font-size: 12px;
+        color: #94a3b8;
+        max-width: 90%;
+      }
+
+      /* === MOBILE-FIRST FRAMING & SCALING REDESIGN === */
+      html, body {
+        overflow-x: hidden;
+        -webkit-text-size-adjust: 100%;
+      }
+      .stage img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          padding-bottom: 145px;
+        }
+        header {
+          position: static;
+          padding: 14px 14px 12px;
+        }
+        .header-inner {
+          flex-direction: column;
+          align-items: stretch;
+          gap: 12px;
+        }
+        .brand {
+          gap: 10px;
+        }
+        .brand h1 {
+          font-size: 18px;
+          line-height: 1.2;
+        }
+        .brand p {
+          font-size: 12px;
+          line-height: 1.4;
+        }
+        .header-actions {
+          flex-wrap: nowrap;
+          overflow-x: auto;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          padding-bottom: 2px;
+          gap: 8px;
+        }
+        .header-actions::-webkit-scrollbar { display: none; }
+        .header-actions .btn {
+          flex: 0 0 auto;
+          white-space: nowrap;
+          font-size: 12.5px;
+          padding: 8px 12px;
+        }
+
+        /* Sticky swipeable category bar on mobile */
+        .simple-bar {
+          position: sticky;
+          top: 0;
+          z-index: 45;
+          margin: 0;
+          padding: 10px 14px;
+          background: rgba(12, 14, 19, 0.94);
+          backdrop-filter: blur(14px);
+          border-bottom: 1px solid var(--border);
+          flex-wrap: nowrap;
+          overflow-x: auto;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          gap: 8px;
+        }
+        .simple-bar::-webkit-scrollbar { display: none; }
+        .simple-btn, #btn-toggle-tabs {
+          flex: 0 0 auto;
+          white-space: nowrap;
+          font-size: 13px;
+          padding: 8px 13px;
+          margin-left: 0 !important;
+        }
+
+        .toolbar {
+          margin: 12px auto 8px;
+          padding: 0 14px;
+          flex-direction: column;
+          align-items: stretch;
+          gap: 10px;
+        }
+        .tabs {
+          flex-wrap: nowrap;
+          overflow-x: auto;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          padding-bottom: 2px;
+        }
+        .tabs::-webkit-scrollbar { display: none; }
+        .tab {
+          flex: 0 0 auto;
+          white-space: nowrap;
+          font-size: 12.5px;
+          padding: 7px 12px;
+        }
+        .search-box {
+          width: 100%;
+          font-size: 15px;
+          padding: 10px 14px;
+        }
+
+        main {
+          padding: 8px 14px 32px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+          gap: 14px;
+        }
+        .mcard:hover { transform: none; }
+        .stage {
+          height: auto;
+          aspect-ratio: 16 / 10;
+          min-height: 185px;
+          max-height: 245px;
+        }
+
+        /* Full-screen mobile demo modal */
+        .demo-modal {
+          padding: 0;
+        }
+        .demo-modal-box {
+          width: 100vw;
+          height: 100dvh;
+          border-radius: 0;
+          border: 0;
+        }
+        .demo-modal-head {
+          padding: 12px 14px;
+        }
+
+        /* Compact mobile bottom drawer */
+        .drawer {
+          padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+        }
+        .drawer-inner {
+          gap: 8px;
+        }
+        .chips-row {
+          flex-wrap: nowrap !important;
+          overflow-x: auto;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          max-height: 36px;
+        }
+        .chips-row::-webkit-scrollbar { display: none; }
+        .note-input {
+          font-size: 14px;
+          padding: 8px 11px;
+        }
+        .prompt-preview {
+          display: none;
+        }
+        .copy-btn {
+          width: 100%;
+          min-height: 44px;
+          font-size: 14px;
+          padding: 10px 16px;
+        }
+      }
+
     </style>
   </head>
   <body>
@@ -528,6 +753,7 @@
           </div>
         </div>
         <div class="header-actions">
+          <a class="catalog-link" href="https://sakdinanxz.github.io/video-style-catalog/">📚 Video Style Catalog ↗</a>
           <button class="btn" id="btn-preset">✨ ชุด ai100dohype</button>
           <button class="btn" id="btn-preset-shop">🛍️ ชุดรีวิวสินค้า/ปักตะกร้า</button>
           <button class="btn" id="btn-preset-fusion">🚀 ชุด Full-Send (126 BPM)</button>
@@ -546,7 +772,8 @@
     </header>
 
     <div class="simple-bar" id="simple-bar">
-      <button class="simple-btn active" data-group="explainer">🎬 วิดีโอ 132 แบบ (ภาพจริง + ดูเดโม)</button>
+      <button class="simple-btn active" data-group="skills">⭐ สกิลทั้งหมด (14)</button>
+      <button class="simple-btn" data-group="explainer">🎬 วิดีโอ 132 แบบ (ภาพจริง + ดูเดโม)</button>
       <button class="simple-btn" data-group="sales">🔥 ขายของ / Shopee / Viral</button>
       <button class="simple-btn" data-group="uikits">✨ UI Layouts + SmoothUI</button>
       <button class="simple-btn" data-group="creative">🎨 ลายเส้น / สารคดี / Retro</button>
@@ -557,6 +784,7 @@
     <div class="toolbar">
       <div class="tabs collapsed" id="tabs">
         <button class="tab active" data-cat="all">ทั้งหมด (445)</button>
+        <button class="tab" data-cat="skills">⭐ สกิลทั้งหมด (14)</button>
         <button class="tab" data-cat="explainer">🎬 Explainer 132 (132)</button>
         <button class="tab" data-cat="uilayouts">🧩 UI Layouts (24)</button>
         <button class="tab" data-cat="smoothui">🧈 SmoothUI (24)</button>
@@ -3683,6 +3911,138 @@
         ITEMS.push(...window.PACK_ITEMS);
       }
 
+
+      // === CURRENT SYNCED SKILLS (14) ===
+      const CURRENT_SKILLS = [
+        {
+          id: "SK-01",
+          cat: "skills",
+          title: "tiktok-workflow (CapCut ป้ายยาหลัก • อัปเดตล่าสุด)",
+          desc: "ตัดคลิป CapCut 9:16 60fps • Safe Zone ≤860px (Hook 28/0.88 • Key Points 17/0.90) • ซับสั้น 2–3 คำตรงเสียง Whisper • ดึงสเปกจริงจากลิงก์สินค้าได้ • Mode A รอพากย์ / Mode B พูดเอง",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">CAPCUT • UPDATED</span><div class="sk-big">tiktok-workflow</div><div class="sk-sub">Safe Zone ไม่ล้นเฟรม • ซับสั้น 2–3 คำ • ดึงสเปกจากลิงก์</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-02",
+          cat: "skills",
+          title: "kinetic-talking-head (CapCut พูดหน้ากล้องพลังสูง)",
+          desc: "จัมป์คัตกระชับ สลับซูม 1.0x / 1.22x + แถบเหลือง #FFE600 ตัวดำ + การ์ด PiP B-Roll ทับคนพูด (สไตล์โปรเจกต์ 1214-4)",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill" style="background:rgba(250,204,21,0.2);color:#fde047;border-color:rgba(250,204,21,0.4)">CAPCUT • HIGH ENERGY</span><div class="sk-big">kinetic-talking-head</div><div class="sk-sub">ซูมสลับ 1.0x/1.22x • กรอบเหลือง • PiP B-Roll</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-03",
+          cat: "skills",
+          title: "capcut-edit (CapCut แต่งคลิปสไตล์ส่วนตัว)",
+          desc: "ตัดต่อ ใส่ฟิลเตอร์ รีทัชผิว และ Vignette ลงโปรเจกต์ CapCut macOS โดยตรงพร้อมตรวจไฟล์ดราฟต์",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">CAPCUT • PERSONAL</span><div class="sk-big">capcut-edit</div><div class="sk-sub">คัต + ฟิลเตอร์ + รีทัช + Vignette</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-04",
+          cat: "skills",
+          title: "tiktok-team (ทีม Affiliate 7 คน + จอตัดต่อสด)",
+          desc: "รันทีม 7 คน (ซี มายด์ ชาร์ป ใบเตย ต้น พาฝัน ปุกกี้) ทำ .srt, ตัดต่อ, ซับไทย 1–2 คำตรงเสียง, แคปชั่น และจอตัดต่อ",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">7-AGENT TEAM</span><div class="sk-big">tiktok-team</div><div class="sk-sub">.SRT • ซับ 1–2 คำ • แคปชั่น • จอตัดต่อ</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-05",
+          cat: "skills",
+          title: "shopee100ai (Shopee Affiliate 60fps 9 โหมด)",
+          desc: "HyperFrames + GSAP 60fps ครบ 9 โหมด: Standard 14-Style, Doc/Vox, Voxel 3D, Pixel-Art, Noir, Cinematic, YouTube 16:9, และ 3D Warm Thai Diorama",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">HYPERFRAMES • 9 MODES</span><div class="sk-big">shopee100ai</div><div class="sk-sub">Standard • Vox • Voxel • Pixel • Noir • 3D Diorama</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-06",
+          cat: "skills",
+          title: "ai100dohype (Talking-Head & AI Explainer 60fps)",
+          desc: "คลิป 60fps 9:16 ตัดพูดกระชับ -14 LUFS + แบ่งจอ Face-Measured + 7 ซีนโมชัน (Timeline UI, Camcorder HUD, Green Grid 3 Cards, CTA)",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">HYPERFRAMES + GSAP</span><div class="sk-big">ai100dohype</div><div class="sk-sub">60fps • 7 Signature Scenes • Rising Blur-In</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-07",
+          cat: "skills",
+          title: "product-motion-styles (4 สไตล์โมชันสินค้า)",
+          desc: "เปลี่ยนรูปสินค้าและสเปกเป็นรีล 9:16 4 สไตล์: Dark Glass Bento, Editorial Magazine, Kinetic Typography, Interactive UI",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">4 PRODUCT STYLES</span><div class="sk-big">product-motion-styles</div><div class="sk-sub">Bento • Editorial • Kinetic Type • Interactive UI</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-08",
+          cat: "skills",
+          title: "explainer-video (132+ สไตล์ YouTube 3D & Canvas)",
+          desc: "จำลองสไตล์ Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO ฯลฯ ด้วย Three.js + Canvas ล้วน $0 AI Cost",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill" style="background:rgba(56,189,248,0.2);color:#7dd3fc;border-color:rgba(56,189,248,0.4)">THREE.JS • 132 TEMPLATES</span><div class="sk-big">explainer-video</div><div class="sk-sub">ดูภาพการ์ด + Live Demo ได้ในแท็บ วิดีโอ 132 แบบ</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-09",
+          cat: "skills",
+          title: "vox (คอลลาจกระดาษสารคดีจากภาพถ่าย 1 ใบ)",
+          desc: "ไดคัตภาพถ่ายจริงพิมพ์ลาย Halftone ขอบกระดาษขาว + กระดาษฉีก + Stop-Motion + ซูมกล้องช้าๆ เรนเดอร์เป็น MP4",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">PHOTO → DOCUMENTARY</span><div class="sk-big">vox</div><div class="sk-sub">Halftone Paper Collage • Stop-Motion MP4</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-10",
+          cat: "skills",
+          title: "animate (แอนิเมชันโค้ดไฟล์เดียว + ซาวด์สกอร์)",
+          desc: "สร้างแอนิเมชัน Cut Paper, Crosshatch Ink, Riso Print, Sketchbook, Manim, Pixel Art, Isometric Line Art พร้อมดนตรีสังเคราะห์",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">PROCEDURAL CANVAS</span><div class="sk-big">animate</div><div class="sk-sub">7 Built-in Looks + แกะสไตล์จาก Reference</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-11",
+          cat: "skills",
+          title: "animated-infographic & chart-animation",
+          desc: "เปลี่ยนตัวเลข สถิติ หรือไฟล์ CSV เป็นอินโฟกราฟิกเคลื่อนไหว ตัวเลขวิ่ง และ Bar Chart Race",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">DATA MOTION</span><div class="sk-big">Infographic &amp; Charts</div><div class="sk-sub">CSV → Bar Chart Race • Counters • Icons</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-12",
+          cat: "skills",
+          title: "ghost-editor (AI ตัดคลิปพูดหน้ากล้องอัตโนมัติ)",
+          desc: "โยนคลิปพูดหน้ากล้องดิบจากมือถือ แปลงเป็นรีลแนวตั้ง 1080×1920 พร้อมลง TikTok / IG / Shorts อัตโนมัติ",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">AUTO TALKING-HEAD</span><div class="sk-big">ghost-editor</div><div class="sk-sub">Raw Phone Take → Finished 9:16 Reel</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-13",
+          cat: "skills",
+          title: "editing / short-editing / broll / clips / short-translate",
+          desc: "ชุดสตูดิโอครบวงจร: ค้นหาคลัง B-Roll ส่วนตัว, ตัดคลิปยาวเป็นชอร์ต, ตัด YouTube, และพากย์ข้ามภาษาด้วยเสียงโคลน ElevenLabs",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">FULL STUDIO SUITE</span><div class="sk-big">editing + broll + clips</div><div class="sk-sub">B-Roll Library • Long→Shorts • Voice Clone Dub</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-14",
+          cat: "skills",
+          title: "publish & zernio-publish (โพสต์/ตั้งเวลา 3 แพลตฟอร์ม)",
+          desc: "เช็กสเปกไฟล์ ทำปก เขียนแคปชั่นและชื่อคลิป YouTube แล้วโพสต์หรือตั้งเวลาลง TikTok / IG Reels / YouTube Shorts",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill">DISTRIBUTION</span><div class="sk-big">publish / zernio</div><div class="sk-sub">TikTok • Instagram Reels • YouTube Shorts</div></div>',
+          animate: () => gsap.timeline()
+        }
+      ];
+      ITEMS.unshift(...CURRENT_SKILLS);
+
       const DEFAULT_PRESET = ["TXT-01", "CARD-01", "CARD-02", "CARD-03", "CARD-04", "CARD-08", "CARD-09", "CAM-01", "CAM-02", "LOOK-01", "SFX-01", "BGM-02"];
       const SHOP_PRESET = ["TXT-01", "TXT-07", "SHOP-01", "SHOP-02", "SHOP-04", "SHOP-05", "SHOP-09", "CARD-10", "CARD-13", "TRN-01", "CAM-01", "LOOK-01", "SFX-01", "BGM-02"];
       const FUSION_PRESET = ["TXT-01", "TXT-07", "TRN-06", "CARD-05", "CARD-08", "CARD-20", "CARD-21", "CARD-10", "CARD-06", "CARD-15", "CARD-07", "CARD-03", "CARD-13", "CARD-17", "CARD-09", "CARD-24", "CAM-01", "CAM-03", "CAM-04", "SFX-01", "BGM-01"];
@@ -3697,9 +4057,10 @@
       const selected = new Set(FUSION_PRESET);
       const timelines = new Map();
       let cardObserver = null;
-      let currentCat = "explainer";
-      let currentGroup = "explainer";
+      let currentCat = "skills";
+      let currentGroup = "skills";
       const GROUPS = {
+        skills: ["skills"],
         explainer: ["explainer"],
         sales: ["shop", "viral", "card", "txt"],
         uikits: ["uilayouts", "smoothui", "saas", "web"],
