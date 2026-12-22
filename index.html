@@ -772,7 +772,7 @@
     </header>
 
     <div class="simple-bar" id="simple-bar">
-      <button class="simple-btn active" data-group="skills">⭐ สกิลทั้งหมด (16)</button>
+      <button class="simple-btn active" data-group="skills">⭐ สกิลทั้งหมด (17)</button>
       <button class="simple-btn" data-group="explainer">🎬 วิดีโอ 132 แบบ (ภาพจริง + ดูเดโม)</button>
       <button class="simple-btn" data-group="sales">🔥 ขายของ / Shopee / Viral</button>
       <button class="simple-btn" data-group="uikits">✨ UI Layouts + SmoothUI</button>
@@ -784,7 +784,7 @@
     <div class="toolbar">
       <div class="tabs collapsed" id="tabs">
         <button class="tab active" data-cat="all">ทั้งหมด (445)</button>
-        <button class="tab" data-cat="skills">⭐ สกิลทั้งหมด (16)</button>
+        <button class="tab" data-cat="skills">⭐ สกิลทั้งหมด (17)</button>
         <button class="tab" data-cat="explainer">🎬 Explainer 132 (132)</button>
         <button class="tab" data-cat="uilayouts">🧩 UI Layouts (24)</button>
         <button class="tab" data-cat="smoothui">🧈 SmoothUI (24)</button>
@@ -3912,7 +3912,7 @@
       }
 
 
-      // === CURRENT SYNCED SKILLS (16) ===
+      // === CURRENT SYNCED SKILLS (17) ===
       const CURRENT_SKILLS = [
         {
           id: "SK-01",
@@ -3957,6 +3957,15 @@
           desc: "แม่แบบ Minecraft 3D แนวตั้งแสงเงาระดับ BSL Shaders: เงา 4K, น้ำสะท้อน PMREM, ตะเกียงไฟจริง, HDR UnrealBloom, ตัวเอก Mode H v2 นูน 3D (ตัวอย่างคลิปจริง: บ้าน 10 ชม. vs ครีเปอร์)",
           stageClass: "skill-stage",
           html: '<div style="position:relative;width:100%;height:100%;background:#070B14;overflow:hidden;border-radius:10px;"><video src="media/minecraftv1_creeper_vo_preview.mp4" poster="media/minecraftv1_poster.jpg" autoplay loop muted playsinline preload="metadata" style="width:100%;height:100%;object-fit:cover;display:block;"></video><span class="sk-pill" style="position:absolute;top:8px;left:8px;background:rgba(7,11,20,0.82);border-color:#facc15;color:#facc15;">NEW • MINECRAFTV1 60FPS</span></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-00B",
+          cat: "skills",
+          title: "minecraftv1-cover — ปก 3D ไวรัลหน้า For You (9:16 Kids CTR)",
+          desc: "แม่แบบทำปก 9:16 ไวรัลจากฉาก 3D จริงในคลิป: จัดมุมกล้องไม่บังหน้า, พาดหัว Kanit 3D นูน, หัวใจ Hardcore พิกเซลแท้, ป้าย+ลูกศรชี้จุดพีก และเว้น TikTok For You Safe Zone ครบ (ส่ง 2 เวอร์ชัน A/B + ภาพ Clean)",
+          stageClass: "skill-stage",
+          html: '<div style="position:relative;width:100%;height:100%;background:radial-gradient(circle at 50% 45%,#132241 0%,#070B14 100%);overflow:hidden;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px;"><img src="media/minecraftv1_cover_creeper.jpg" alt="ปกไวรัล บ้าน 10 ชม." style="height:100%;width:auto;max-width:48%;object-fit:cover;border-radius:8px;border:2px solid rgba(250,204,21,0.75);box-shadow:0 8px 20px rgba(0,0,0,0.6);" /><img src="media/minecraftv1_cover_chicken.jpg" alt="ปกไวรัล รอดมังกร 100 วัน" style="height:100%;width:auto;max-width:48%;object-fit:cover;border-radius:8px;border:2px solid rgba(56,189,248,0.75);box-shadow:0 8px 20px rgba(0,0,0,0.6);" /><span class="sk-pill" style="position:absolute;top:8px;left:8px;background:rgba(7,11,20,0.86);border-color:#38bdf8;color:#7dd3fc;">NEW • COVER 9:16 VIRAL</span></div>',
           animate: () => gsap.timeline()
         },
         {
