@@ -772,7 +772,7 @@
     </header>
 
     <div class="simple-bar" id="simple-bar">
-      <button class="simple-btn active" data-group="skills">⭐ สกิลทั้งหมด (14)</button>
+      <button class="simple-btn active" data-group="skills">⭐ สกิลทั้งหมด (16)</button>
       <button class="simple-btn" data-group="explainer">🎬 วิดีโอ 132 แบบ (ภาพจริง + ดูเดโม)</button>
       <button class="simple-btn" data-group="sales">🔥 ขายของ / Shopee / Viral</button>
       <button class="simple-btn" data-group="uikits">✨ UI Layouts + SmoothUI</button>
@@ -784,7 +784,7 @@
     <div class="toolbar">
       <div class="tabs collapsed" id="tabs">
         <button class="tab active" data-cat="all">ทั้งหมด (445)</button>
-        <button class="tab" data-cat="skills">⭐ สกิลทั้งหมด (14)</button>
+        <button class="tab" data-cat="skills">⭐ สกิลทั้งหมด (16)</button>
         <button class="tab" data-cat="explainer">🎬 Explainer 132 (132)</button>
         <button class="tab" data-cat="uilayouts">🧩 UI Layouts (24)</button>
         <button class="tab" data-cat="smoothui">🧈 SmoothUI (24)</button>
@@ -3912,7 +3912,7 @@
       }
 
 
-      // === CURRENT SYNCED SKILLS (14) ===
+      // === CURRENT SYNCED SKILLS (16) ===
       const CURRENT_SKILLS = [
         {
           id: "SK-01",
@@ -3921,6 +3921,15 @@
           desc: "ตัดคลิป CapCut 9:16 60fps • Safe Zone ≤860px (Hook 28/0.88 • Key Points 17/0.90) • ซับสั้น 2–3 คำตรงเสียง Whisper • ดึงสเปกจริงจากลิงก์สินค้าได้ • Mode A รอพากย์ / Mode B พูดเอง",
           stageClass: "skill-stage",
           html: '<div class="sk-card-viz"><span class="sk-pill">CAPCUT • UPDATED</span><div class="sk-big">tiktok-workflow</div><div class="sk-sub">Safe Zone ไม่ล้นเฟรม • ซับสั้น 2–3 คำ • ดึงสเปกจากลิงก์</div></div>',
+          animate: () => gsap.timeline()
+        },
+        {
+          id: "SK-01B",
+          cat: "skills",
+          title: "tiktok-workflow Mode B v2 (เวอร์ชันทดลอง • กำลังพัฒนา)",
+          desc: "เวอร์ชันทดลองต่อยอดจาก Mode B • ตัดคำฟุ่มเฟือย \"นะครับ\" ที่พูดซ้ำถี่ออกบ้าง • ตัดกระชับขึ้น • เพิ่มรอบตรวจทานมุมมองคนดูจริง (ดูแล้วอยากซื้อไหม พูดวน/ปวดหัวไหม) แล้วแก้จนเนียนก่อนส่ง",
+          stageClass: "skill-stage",
+          html: '<div class="sk-card-viz"><span class="sk-pill" style="background:rgba(245,158,11,0.22);color:#fcd34d;border-color:rgba(245,158,11,0.45)">🧪 EXPERIMENTAL • กำลังพัฒนา</span><div class="sk-big">tiktok-workflow v2</div><div class="sk-sub">ลดคำว่า \"นะครับ\" • ตัดกระชับ • ตรวจมุมคนดูจริง</div></div>',
           animate: () => gsap.timeline()
         },
         {
