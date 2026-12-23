@@ -85,12 +85,6 @@
         font-family: -apple-system, BlinkMacSystemFont, sans-serif;
       }
 
-      .header-actions {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        flex-wrap: wrap;
-      }
       .btn {
         border: 1px solid var(--border);
         background: var(--surface-2);
@@ -519,27 +513,6 @@
         }
       }
 
-      /* Cross-site link */
-      .catalog-link {
-        background: rgba(56, 189, 248, 0.16);
-        border: 1px solid rgba(56, 189, 248, 0.4);
-        color: #7dd3fc;
-        text-decoration: none;
-        font-size: 13px;
-        padding: 8px 13px;
-        border-radius: 10px;
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        white-space: nowrap;
-        flex: 0 0 auto;
-        transition: all 0.16s ease;
-      }
-      .catalog-link:hover {
-        background: rgba(56, 189, 248, 0.28);
-        color: #fff;
-      }
-
       /* Skill preview stage */
       .stage.skill-stage {
         background: radial-gradient(circle at 20% 20%, #1c2438 0%, #0d1018 75%);
@@ -612,21 +585,6 @@
         .brand p {
           font-size: 12px;
           line-height: 1.4;
-        }
-        .header-actions {
-          flex-wrap: nowrap;
-          overflow-x: auto;
-          -webkit-overflow-scrolling: touch;
-          scrollbar-width: none;
-          padding-bottom: 2px;
-          gap: 8px;
-        }
-        .header-actions::-webkit-scrollbar { display: none; }
-        .header-actions .btn {
-          flex: 0 0 auto;
-          white-space: nowrap;
-          font-size: 12.5px;
-          padding: 8px 12px;
         }
 
         /* Sticky swipeable category bar on mobile */
@@ -751,22 +709,6 @@
             <h1>Motion Picker &amp; Prompt Builder</h1>
             <p>พรีวิวโมชั่น 60fps จริงด้วย GSAP • กดเลือกที่ชอบแล้วคัดลอกคำสั่งส่งให้ AI ตัดต่อได้ทันที</p>
           </div>
-        </div>
-        <div class="header-actions">
-          <a class="catalog-link" href="https://sakdinanxz.github.io/video-style-catalog/">📚 Video Style Catalog ↗</a>
-          <button class="btn" id="btn-preset">✨ ชุด ai100dohype</button>
-          <button class="btn" id="btn-preset-shop">🛍️ ชุดรีวิวสินค้า/ปักตะกร้า</button>
-          <button class="btn" id="btn-preset-fusion">🚀 ชุด Full-Send (126 BPM)</button>
-          <button class="btn btn-orange" id="btn-preset-hybrid">⚡ ชุด All-In (RVM + 3D + Ghost)</button>
-          <button class="btn" id="btn-preset-char">🧸 ชุด Mascot + Web Kit</button>
-          <button class="btn" id="btn-preset-engine">⚙️ ชุด 14 GitHub Engines</button>
-          <button class="btn" id="btn-preset-viral">🔥 ชุด Viral TikTok/Reels</button>
-          <button class="btn" id="btn-preset-doc">🗺️ ชุดสารคดี Vox/Harris</button>
-          <button class="btn" id="btn-preset-saas">💎 ชุด SaaS Bento/Glass</button>
-          <button class="btn" id="btn-preset-explainer">🎬 ชุด YouTube Explainer 3D</button>
-          <button class="btn" id="btn-preset-uikit">🧩 ชุด UI Layouts + SmoothUI</button>
-          <button class="btn" id="btn-replay-all">↻ เล่นซ้ำทั้งหมด</button>
-          <button class="btn" id="btn-clear">ล้างที่เลือก</button>
         </div>
       </div>
     </header>
@@ -4266,99 +4208,11 @@
       // Note input
       noteInput.addEventListener("input", updateDrawer);
 
-      // Actions
-      document.getElementById("btn-preset").addEventListener("click", () => {
-        selected.clear();
-        DEFAULT_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-shop").addEventListener("click", () => {
-        selected.clear();
-        SHOP_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-fusion").addEventListener("click", () => {
-        selected.clear();
-        FUSION_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-hybrid").addEventListener("click", () => {
-        selected.clear();
-        HYBRID_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-char").addEventListener("click", () => {
-        selected.clear();
-        CHAR_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-engine").addEventListener("click", () => {
-        selected.clear();
-        ENGINE_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-viral").addEventListener("click", () => {
-        selected.clear();
-        VIRAL_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-doc").addEventListener("click", () => {
-        selected.clear();
-        DOC_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-saas").addEventListener("click", () => {
-        selected.clear();
-        SAAS_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-explainer").addEventListener("click", () => {
-        selected.clear();
-        EXPLAINER_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-preset-uikit").addEventListener("click", () => {
-        selected.clear();
-        UIKIT_PRESET.forEach((id) => selected.add(id));
-        renderGrid();
-        updateDrawer();
-      });
-
       // Auto-sync tab counts
       document.querySelectorAll("#tabs .tab").forEach((tab) => {
         const cat = tab.dataset.cat;
         const count = cat === "all" ? ITEMS.length : ITEMS.filter((i) => i.cat === cat).length;
         tab.textContent = tab.textContent.replace(/\(\d+\)/, `(${count})`);
-      });
-
-      document.getElementById("btn-clear").addEventListener("click", () => {
-        selected.clear();
-        renderGrid();
-        updateDrawer();
-      });
-
-      document.getElementById("btn-replay-all").addEventListener("click", () => {
-        timelines.forEach((tl) => tl && tl.restart());
       });
 
       copyBtn.addEventListener("click", async () => {
