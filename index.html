@@ -472,6 +472,28 @@
       .note-input:focus {
         border-color: var(--orange);
       }
+      .drawer-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .clear-btn {
+        background: var(--surface-2);
+        color: var(--muted);
+        border: 1px solid var(--border);
+        font-family: inherit;
+        font-size: 14px;
+        padding: 14px 16px;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: all 0.16s ease;
+        white-space: nowrap;
+      }
+      .clear-btn:hover {
+        color: #fca5a5;
+        border-color: rgba(248, 113, 113, 0.55);
+        background: rgba(248, 113, 113, 0.12);
+      }
       .copy-btn {
         background: linear-gradient(135deg, var(--orange), #ff7a3d);
         color: #fff;
@@ -508,8 +530,11 @@
         .drawer-inner {
           grid-template-columns: 1fr;
         }
-        .copy-btn {
+        .drawer-actions {
           width: 100%;
+        }
+        .copy-btn {
+          flex: 1;
         }
       }
 
@@ -690,8 +715,16 @@
         .prompt-preview {
           display: none;
         }
+        .drawer-actions {
+          gap: 8px;
+        }
+        .clear-btn {
+          min-height: 44px;
+          font-size: 13.5px;
+          padding: 10px 13px;
+        }
         .copy-btn {
-          width: 100%;
+          flex: 1;
           min-height: 44px;
           font-size: 14px;
           padding: 10px 16px;
@@ -784,7 +817,10 @@
           </div>
           <div class="prompt-preview" id="prompt-preview"></div>
         </div>
-        <button class="copy-btn" id="btn-copy">📋 คัดลอกคำสั่งส่งให้ AI</button>
+        <div class="drawer-actions">
+          <button class="clear-btn" id="btn-clear">🗑️ ล้างตัวเลือก</button>
+          <button class="copy-btn" id="btn-copy">📋 คัดลอกคำสั่งส่งให้ AI</button>
+        </div>
       </div>
     </div>
 
@@ -4213,6 +4249,12 @@
         const cat = tab.dataset.cat;
         const count = cat === "all" ? ITEMS.length : ITEMS.filter((i) => i.cat === cat).length;
         tab.textContent = tab.textContent.replace(/\(\d+\)/, `(${count})`);
+      });
+
+      document.getElementById("btn-clear").addEventListener("click", () => {
+        selected.clear();
+        renderGrid();
+        updateDrawer();
       });
 
       copyBtn.addEventListener("click", async () => {
