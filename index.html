@@ -747,19 +747,19 @@
     </header>
 
     <div class="simple-bar" id="simple-bar">
-      <button class="simple-btn active" data-group="skills">⭐ สกิลทั้งหมด (17)</button>
+      <button class="simple-btn active" data-group="skills">⭐ สกิลทั้งหมด (2)</button>
       <button class="simple-btn" data-group="explainer">🎬 วิดีโอ 132 แบบ (ภาพจริง + ดูเดโม)</button>
       <button class="simple-btn" data-group="sales">🔥 ขายของ / Shopee / Viral</button>
       <button class="simple-btn" data-group="uikits">✨ UI Layouts + SmoothUI</button>
       <button class="simple-btn" data-group="creative">🎨 ลายเส้น / สารคดี / Retro</button>
-      <button class="simple-btn" data-group="all">🔍 ทั้งหมด (445)</button>
-      <button class="btn" id="btn-toggle-tabs" style="margin-left:auto;">⚙️ เปิด/ซ่อนหมวดย่อย 23 แท็บ</button>
+      <button class="simple-btn" data-group="all">🔍 ทั้งหมด (418)</button>
+      <button class="btn" id="btn-toggle-tabs" style="margin-left:auto;">⚙️ เปิด/ซ่อนหมวดย่อย 22 แท็บ</button>
     </div>
 
     <div class="toolbar">
       <div class="tabs collapsed" id="tabs">
-        <button class="tab active" data-cat="all">ทั้งหมด (445)</button>
-        <button class="tab" data-cat="skills">⭐ สกิลทั้งหมด (17)</button>
+        <button class="tab active" data-cat="all">ทั้งหมด (418)</button>
+        <button class="tab" data-cat="skills">⭐ สกิลทั้งหมด (2)</button>
         <button class="tab" data-cat="explainer">🎬 Explainer 132 (132)</button>
         <button class="tab" data-cat="uilayouts">🧩 UI Layouts (24)</button>
         <button class="tab" data-cat="smoothui">🧈 SmoothUI (24)</button>
@@ -770,7 +770,6 @@
         <button class="tab" data-cat="saas">💎 SaaS / Bento / Glass (16)</button>
         <button class="tab" data-cat="retro">👾 Retro / Anime / Pixel (16)</button>
         <button class="tab" data-cat="mimic">🎨 ReelMimic (20)</button>
-        <button class="tab" data-cat="char">🧸 Character / Mascot (12)</button>
         <button class="tab" data-cat="web">✨ Web &amp; UI Kit (18)</button>
         <button class="tab" data-cat="kit">🔤 Fonts &amp; Skills (20)</button>
         <button class="tab" data-cat="txt">ฟอนต์ &amp; ซับ (9)</button>
@@ -3207,302 +3206,6 @@
           }
         },
         // ═══════════════════════════════════════════════
-        // 🧸 CHARACTER / MASCOT (12) — ตำแหน่ง & แอ็กชันแขนขา
-        // ═══════════════════════════════════════════════
-        {
-          id: "CHAR-01",
-          cat: "char",
-          tag: "มุมซ้ายล่าง · Hook",
-          title: "มุมซ้ายล่าง: โบกมือทักทาย",
-          desc: "คาแรกเตอร์โผล่ขึ้นมาจากมุมซ้ายล่าง ยกแขนโบกมือทักทายตอนเปิดคลิป Hook (วางทับฟุตเทจหลักได้)",
-          stageClass: "cam-bg",
-          html: `<div style="position:relative;width:160px;height:96px;border:1px dashed #334155;border-radius:10px;overflow:hidden;background:#0b101d;">
-            <span style="position:absolute;top:6px;right:8px;font-size:9px;color:#64748b;">BOTTOM-LEFT</span>
-            <svg class="ch-body" viewBox="0 0 80 80" width="66" height="66" style="position:absolute;left:4px;bottom:-4px;">
-              <circle cx="36" cy="24" r="13" fill="#facc15" stroke="#1e293b" stroke-width="2.5"/>
-              <circle cx="32" cy="22" r="2" fill="#0f172a"/><circle cx="40" cy="22" r="2" fill="#0f172a"/>
-              <path d="M31 28 Q36 33 41 28" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
-              <rect x="26" y="38" width="20" height="24" rx="9" fill="#f25c2a"/>
-              <path d="M27 45 L15 56" stroke="#facc15" stroke-width="4.5" stroke-linecap="round"/>
-              <g class="ch-arm" style="transform-origin:45px 44px;">
-                <path d="M45 44 L62 24" stroke="#facc15" stroke-width="4.5" stroke-linecap="round"/>
-                <circle cx="63" cy="23" r="4" fill="#facc15"/>
-              </g>
-              <path d="M31 62 L29 74 M41 62 L43 74" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
-            </svg>
-          </div>`,
-          animate: (el) => {
-            const b = el.querySelector(".ch-body");
-            const arm = el.querySelector(".ch-arm");
-            return gsap.timeline({ repeat: -1, repeatDelay: 0.6 })
-              .fromTo(b, { y: 36, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: "back.out(1.8)" })
-              .to(arm, { rotation: -24, duration: 0.16, yoyo: true, repeat: 5, ease: "sine.inOut" });
-          }
-        },
-        {
-          id: "CHAR-02",
-          cat: "char",
-          tag: "มุมขวาล่าง · CTA",
-          title: "มุมขวาล่าง: ชี้ตะกร้า / CTA",
-          desc: "คาแรกเตอร์อยู่มุมขวาล่าง ยื่นแขนชี้ลงพิกัดตะกร้าพร้อมป้ายเด้งดึงสายตาช่วงปิดการขาย",
-          stageClass: "cam-bg",
-          html: `<div style="position:relative;width:160px;height:96px;border:1px dashed #334155;border-radius:10px;overflow:hidden;background:#0b101d;">
-            <div class="ch-cta" style="position:absolute;left:10px;bottom:10px;background:#f25c2a;color:#fff;font-size:10px;padding:4px 8px;border-radius:6px;font-weight:700;">🛒 กดตะกร้า</div>
-            <svg viewBox="0 0 80 80" width="64" height="64" style="position:absolute;right:4px;bottom:-4px;">
-              <circle cx="44" cy="24" r="13" fill="#38bdf8" stroke="#0f172a" stroke-width="2.5"/>
-              <circle cx="40" cy="22" r="2" fill="#0f172a"/><circle cx="48" cy="22" r="2" fill="#0f172a"/>
-              <path d="M39 28 Q44 32 49 28" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
-              <rect x="34" y="38" width="20" height="24" rx="9" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
-              <g class="ch-pt" style="transform-origin:35px 46px;">
-                <path d="M35 46 L12 58" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
-              </g>
-              <path d="M53 45 L64 56 M39 62 L37 74 M49 62 L51 74" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
-            </svg>
-          </div>`,
-          animate: (el) => {
-            const pt = el.querySelector(".ch-pt");
-            const cta = el.querySelector(".ch-cta");
-            return gsap.timeline({ repeat: -1, yoyo: true })
-              .to(pt, { rotation: 10, duration: 0.35, ease: "power1.inOut" })
-              .to(cta, { scale: 1.12, duration: 0.35, ease: "back.out(2)" }, 0);
-          }
-        },
-        {
-          id: "CHAR-03",
-          cat: "char",
-          tag: "ตรงกลางจอ · Showcase",
-          title: "ตรงกลางจอ: กระโดดชูสินค้า",
-          desc: "คาแรกเตอร์กระโดดขึ้นตรงกลางเฟรม กางแขนสองข้างชูการ์ดสินค้า/ราคาให้เด่นเต็มตา",
-          stageClass: "cam-bg",
-          html: `<div style="position:relative;width:160px;height:96px;border:1px dashed #334155;border-radius:10px;display:flex;align-items:flex-end;justify-content:center;background:#0b101d;padding-bottom:4px;">
-            <svg class="ch-jmp" viewBox="0 0 90 88" width="78" height="78">
-              <rect x="27" y="4" width="36" height="18" rx="5" fill="#facc15"/>
-              <text x="45" y="16" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a">99฿</text>
-              <circle cx="45" cy="36" r="11" fill="#4ade80" stroke="#0f172a" stroke-width="2"/>
-              <circle cx="41" cy="34" r="1.8" fill="#0f172a"/><circle cx="49" cy="34" r="1.8" fill="#0f172a"/>
-              <rect x="36" y="48" width="18" height="20" rx="8" fill="#16a34a"/>
-              <path d="M37 52 L25 20 M53 52 L65 20" stroke="#4ade80" stroke-width="4" stroke-linecap="round"/>
-              <path d="M40 68 L34 80 M50 68 L56 80" stroke="#4ade80" stroke-width="4" stroke-linecap="round"/>
-            </svg>
-          </div>`,
-          animate: (el) => {
-            const j = el.querySelector(".ch-jmp");
-            return gsap.timeline({ repeat: -1, repeatDelay: 0.3 })
-              .to(j, { y: -14, scaleY: 1.08, scaleX: 0.94, duration: 0.32, ease: "power2.out" })
-              .to(j, { y: 0, scaleY: 0.92, scaleX: 1.08, duration: 0.25, ease: "bounce.out" })
-              .to(j, { scaleY: 1, scaleX: 1, duration: 0.15 });
-          }
-        },
-        {
-          id: "CHAR-04",
-          cat: "char",
-          tag: "ขอบจอ · Peek",
-          title: "โผล่แอบดูจากขอบซ้าย/ขวา",
-          desc: "คาแรกเตอร์เอียงตัวเกาะขอบจอโผล่หัวกับมือออกมาแอบมอง ใช้เป็น Pattern Interrupt แก้คลิปนิ่ง",
-          stageClass: "cam-bg",
-          html: `<div style="position:relative;width:160px;height:96px;border:1px dashed #334155;border-radius:10px;overflow:hidden;background:#0b101d;">
-            <span style="position:absolute;bottom:6px;left:10px;font-size:9px;color:#64748b;">EDGE PEEK</span>
-            <svg class="ch-peek" viewBox="0 0 70 70" width="60" height="60" style="position:absolute;right:-8px;top:16px;">
-              <circle cx="38" cy="34" r="16" fill="#c084fc" stroke="#0f172a" stroke-width="2.5"/>
-              <circle cx="31" cy="31" r="2.5" fill="#0f172a"/><circle cx="41" cy="31" r="2.5" fill="#0f172a"/>
-              <circle cx="20" cy="44" r="5" fill="#c084fc" stroke="#0f172a" stroke-width="2"/>
-            </svg>
-          </div>`,
-          animate: (el) => {
-            const p = el.querySelector(".ch-peek");
-            return gsap.timeline({ repeat: -1, repeatDelay: 0.8 })
-              .fromTo(p, { x: 46, rotation: 22 }, { x: 0, rotation: -8, duration: 0.45, ease: "back.out(2)" })
-              .to(p, { x: 46, rotation: 22, duration: 0.35, delay: 1.0, ease: "power2.in" });
-          }
-        },
-        {
-          id: "CHAR-05",
-          cat: "char",
-          tag: "ข้ามจอ · Walk",
-          title: "เดินสับขาข้ามจอถือป้าย",
-          desc: "คาแรกเตอร์เดินแกว่งแขนสับขาจากซ้ายไปขวา พร้อมถือป้ายหัวข้อหรือโปรโมชันผ่านหน้าจอ",
-          stageClass: "cam-bg",
-          html: `<div style="position:relative;width:160px;height:96px;border:1px dashed #334155;border-radius:10px;overflow:hidden;background:#0b101d;">
-            <svg class="ch-walk" viewBox="0 0 80 80" width="62" height="62" style="position:absolute;bottom:2px;left:-40px;">
-              <rect x="40" y="6" width="34" height="18" rx="4" fill="#f43f5e"/>
-              <text x="57" y="18" text-anchor="middle" font-size="8" font-weight="700" fill="#fff">NEW!</text>
-              <line x1="48" y1="24" x2="44" y2="50" stroke="#e2e8f0" stroke-width="2.5"/>
-              <circle cx="30" cy="30" r="10" fill="#fb923c"/>
-              <rect x="23" y="41" width="14" height="18" rx="6" fill="#ea580c"/>
-              <path class="ch-leg1" d="M27 59 L20 74" stroke="#fb923c" stroke-width="4" stroke-linecap="round" style="transform-origin:27px 59px;"/>
-              <path class="ch-leg2" d="M33 59 L40 74" stroke="#fb923c" stroke-width="4" stroke-linecap="round" style="transform-origin:33px 59px;"/>
-            </svg>
-          </div>`,
-          animate: (el) => {
-            const w = el.querySelector(".ch-walk");
-            const l1 = el.querySelector(".ch-leg1");
-            const l2 = el.querySelector(".ch-leg2");
-            const tl = gsap.timeline({ repeat: -1 });
-            tl.fromTo(w, { x: 0 }, { x: 210, duration: 2.8, ease: "none" }, 0);
-            tl.to(l1, { rotation: 28, duration: 0.2, yoyo: true, repeat: 13 }, 0);
-            tl.to(l2, { rotation: -28, duration: 0.2, yoyo: true, repeat: 13 }, 0);
-            return tl;
-          }
-        },
-        {
-          id: "CHAR-06",
-          cat: "char",
-          tag: "มุมล่าง · Narrator",
-          title: "พากย์เสียง / ขยับปากตามคำพูด",
-          desc: "คาแรกเตอร์มุมซ้ายล่าง/ขวาล่างพยักหน้าและขยับปาก-มือตามจังหวะเสียงพากย์สไตล์ Mascot VTuber",
-          stageClass: "cam-bg",
-          html: `<div style="display:flex;align-items:center;gap:10px;">
-            <svg class="ch-nar" viewBox="0 0 64 64" width="54" height="54">
-              <circle cx="32" cy="28" r="18" fill="#60a5fa" stroke="#1e293b" stroke-width="2.5"/>
-              <circle cx="26" cy="24" r="2.5" fill="#0f172a"/><circle cx="38" cy="24" r="2.5" fill="#0f172a"/>
-              <ellipse class="ch-m" cx="32" cy="34" rx="5" ry="2.5" fill="#0f172a"/>
-            </svg>
-            <div style="background:#1e293b;border:1px solid #38bdf8;border-radius:10px;padding:6px 10px;font-size:10px;color:#e0f2fe;">"รุ่นนี้เบา<br/>จับถนัดมือ!"</div>
-          </div>`,
-          animate: (el) => {
-            const m = el.querySelector(".ch-m");
-            const n = el.querySelector(".ch-nar");
-            const tl = gsap.timeline({ repeat: -1 });
-            tl.to(m, { attr: { ry: 6 }, duration: 0.14, yoyo: true, repeat: 7 }, 0);
-            tl.to(n, { y: -4, rotation: 3, duration: 0.28, yoyo: true, repeat: 3 }, 0);
-            return tl;
-          }
-        },
-        {
-          id: "CHAR-07",
-          cat: "char",
-          tag: "Reaction · Peak",
-          title: "Reaction ตกใจ / ว้าว! (Mind-Blown)",
-          desc: "ยกสองมือจับหัว ตัวสั่นพร้อมสายฟ้าแตกออก ใช้ช่วงเฉลยราคาหรือจุดพีคของคลิป",
-          stageClass: "cam-bg",
-          html: `<div style="position:relative;display:flex;align-items:center;justify-content:center;">
-            <span class="ch-zap" style="position:absolute;top:-10px;left:-14px;font-size:16px;">⚡</span>
-            <span class="ch-zap" style="position:absolute;top:-10px;right:-14px;font-size:16px;">💥</span>
-            <svg class="ch-shk" viewBox="0 0 70 70" width="60" height="60">
-              <circle cx="35" cy="28" r="14" fill="#fde047" stroke="#0f172a" stroke-width="2.5"/>
-              <circle cx="30" cy="25" r="3" fill="#0f172a"/><circle cx="40" cy="25" r="3" fill="#0f172a"/>
-              <ellipse cx="35" cy="34" rx="4" ry="6" fill="#dc2626"/>
-              <path d="M22 48 L18 28 M48 48 L52 28" stroke="#fde047" stroke-width="4.5" stroke-linecap="round"/>
-              <rect x="25" y="44" width="20" height="20" rx="8" fill="#ef4444"/>
-            </svg>
-          </div>`,
-          animate: (el) => {
-            const s = el.querySelector(".ch-shk");
-            const z = el.querySelectorAll(".ch-zap");
-            const tl = gsap.timeline({ repeat: -1, repeatDelay: 0.5 });
-            tl.to(s, { x: -3, duration: 0.06, yoyo: true, repeat: 9 }, 0);
-            tl.fromTo(z, { scale: 0.5, opacity: 0.3 }, { scale: 1.35, opacity: 1, duration: 0.25, yoyo: true, repeat: 1 }, 0);
-            return tl;
-          }
-        },
-        {
-          id: "CHAR-08",
-          cat: "char",
-          tag: "Reaction · Question",
-          title: "Reaction คิดหนัก / สงสัย (?)",
-          desc: "เอามือจับคาง มีเครื่องหมายคำถามลอยขึ้นบนหัว เหมาะกับช่วงตั้งคำถามเปิดเรื่อง",
-          stageClass: "cam-bg",
-          html: `<div style="position:relative;display:flex;align-items:center;justify-content:center;">
-            <span class="ch-q" style="position:absolute;top:-14px;right:-8px;font-size:18px;font-weight:900;color:#facc15;">?</span>
-            <svg viewBox="0 0 70 70" width="58" height="58">
-              <circle cx="35" cy="28" r="14" fill="#a78bfa" stroke="#0f172a" stroke-width="2.5"/>
-              <circle cx="31" cy="26" r="2" fill="#0f172a"/><circle cx="40" cy="26" r="2" fill="#0f172a"/>
-              <line x1="31" y1="34" x2="39" y2="34" stroke="#0f172a" stroke-width="2.2" stroke-linecap="round"/>
-              <rect x="26" y="44" width="18" height="20" rx="8" fill="#6d28d9"/>
-              <path d="M44 50 L40 37" stroke="#a78bfa" stroke-width="4" stroke-linecap="round"/>
-            </svg>
-          </div>`,
-          animate: (el) => {
-            const q = el.querySelector(".ch-q");
-            return gsap.timeline({ repeat: -1, yoyo: true })
-              .to(q, { y: -7, rotation: 15, scale: 1.2, duration: 0.65, ease: "sine.inOut" });
-          }
-        },
-        {
-          id: "CHAR-09",
-          cat: "char",
-          tag: "Reaction · Verdict",
-          title: "ชูนิ้วโป้ง / ผ่าน! (Approved)",
-          desc: "คาแรกเตอร์ยกนิ้วโป้งพร้อมป้ายเขียว APPROVED ตอนสรุปข้อดีหรือฟันธงว่าคุ้ม",
-          stageClass: "cam-bg",
-          html: `<div style="display:flex;align-items:center;gap:8px;">
-            <div class="ch-th" style="font-size:32px;">👍</div>
-            <div style="background:#052e16;border:1px solid #22c55e;color:#86efac;font-size:11px;padding:5px 10px;border-radius:8px;font-weight:700;">ผ่าน! คุ้มจริง</div>
-          </div>`,
-          animate: (el) => {
-            const t = el.querySelector(".ch-th");
-            return gsap.timeline({ repeat: -1, repeatDelay: 0.5 })
-              .fromTo(t, { scale: 0.6, rotation: -25 }, { scale: 1.2, rotation: 8, duration: 0.35, ease: "back.out(2.5)" })
-              .to(t, { scale: 1, rotation: 0, duration: 0.25 });
-          }
-        },
-        {
-          id: "CHAR-10",
-          cat: "char",
-          tag: "บนการ์ด · Sit",
-          title: "นั่งห้อยขาบนขอบการ์ดสเปก",
-          desc: "คาแรกเตอร์นั่งห้อยขาแกว่งไปมาบนขอบบนของการ์ดข้อมูล/สเปกสินค้า เพิ่มความน่ารักมีชีวิตชีวา",
-          stageClass: "cam-bg",
-          html: `<div style="position:relative;padding-top:26px;">
-            <svg viewBox="0 0 60 44" width="48" height="36" style="position:absolute;top:0;right:12px;">
-              <circle cx="30" cy="14" r="10" fill="#fb7185"/>
-              <rect x="22" y="24" width="16" height="10" rx="5" fill="#e11d48"/>
-              <line class="ch-sw1" x1="26" y1="33" x2="23" y2="43" stroke="#fb7185" stroke-width="3.5" stroke-linecap="round" style="transform-origin:26px 33px;"/>
-              <line class="ch-sw2" x1="34" y1="33" x2="37" y2="43" stroke="#fb7185" stroke-width="3.5" stroke-linecap="round" style="transform-origin:34px 33px;"/>
-            </svg>
-            <div style="width:140px;background:#1e293b;border:1px solid #475569;border-radius:10px;padding:10px 12px;font-size:11px;color:#f1f5f9;">
-              SPEC CARD<br/><span style="font-size:9px;color:#94a3b8;">น้ำหนักเบา 18g</span>
-            </div>
-          </div>`,
-          animate: (el) => {
-            const s1 = el.querySelector(".ch-sw1");
-            const s2 = el.querySelector(".ch-sw2");
-            const tl = gsap.timeline({ repeat: -1, yoyo: true });
-            tl.to(s1, { rotation: 22, duration: 0.45, ease: "sine.inOut" }, 0);
-            tl.to(s2, { rotation: -22, duration: 0.45, ease: "sine.inOut" }, 0);
-            return tl;
-          }
-        },
-        {
-          id: "CHAR-11",
-          cat: "char",
-          tag: "2 ตัว · Duo",
-          title: "2 คาแรกเตอร์คุยโต้ตอบ (ซ้าย-ขวา)",
-          desc: "คาแรกเตอร์ซ้ายและขวาเด้งคุยสลับกัน เหมาะกับฉากถาม-ตอบ หรือเปรียบเทียบของเก่า vs ของใหม่",
-          stageClass: "cam-bg",
-          html: `<div style="display:flex;align-items:flex-end;gap:26px;">
-            <div class="ch-d1" style="width:36px;height:36px;border-radius:50%;background:#38bdf8;display:flex;align-items:center;justify-content:center;font-size:16px;border:2px solid #fff;">🙂</div>
-            <div class="ch-d2" style="width:36px;height:36px;border-radius:50%;background:#f97316;display:flex;align-items:center;justify-content:center;font-size:16px;border:2px solid #fff;">😎</div>
-          </div>`,
-          animate: (el) => {
-            const d1 = el.querySelector(".ch-d1");
-            const d2 = el.querySelector(".ch-d2");
-            return gsap.timeline({ repeat: -1 })
-              .to(d1, { y: -12, scale: 1.15, duration: 0.25, ease: "back.out(2)" })
-              .to(d1, { y: 0, scale: 1, duration: 0.2 })
-              .to(d2, { y: -12, scale: 1.15, duration: 0.25, ease: "back.out(2)" })
-              .to(d2, { y: 0, scale: 1, duration: 0.2 });
-          }
-        },
-        {
-          id: "CHAR-12",
-          cat: "char",
-          tag: "Transition · Toss",
-          title: "โยนการ์ดเข้ากลางจอ (Toss-In)",
-          desc: "คาแรกเตอร์มุมซ้ายโยนป้ายราคาหรือรูปสินค้าโค้งลอยเข้ามากลางจอเป็น Transition สนุกๆ",
-          stageClass: "cam-bg",
-          html: `<div style="position:relative;width:160px;height:80px;display:flex;align-items:center;justify-content:center;">
-            <span style="position:absolute;left:6px;bottom:6px;font-size:22px;">🧍</span>
-            <div class="ch-toss" style="background:#facc15;color:#0f172a;font-size:11px;font-weight:800;padding:6px 12px;border-radius:8px;box-shadow:0 6px 16px rgba(250,204,21,0.4);">โปรฯ พิเศษ!</div>
-          </div>`,
-          animate: (el) => {
-            const t = el.querySelector(".ch-toss");
-            return gsap.timeline({ repeat: -1, repeatDelay: 0.6 })
-              .fromTo(t, { x: -65, y: 24, scale: 0.3, rotation: -35, opacity: 0 }, { x: 10, y: -6, scale: 1.05, rotation: 6, opacity: 1, duration: 0.5, ease: "back.out(1.8)" })
-              .to(t, { y: 0, rotation: 0, scale: 1, duration: 0.2 });
-          }
-        },
-        // ═══════════════════════════════════════════════
         // ✨ WEB & UI KIT — EXPANDED (WEB-08..WEB-18)
         // ═══════════════════════════════════════════════
         {
@@ -3890,47 +3593,12 @@
       }
 
 
-      // === CURRENT SYNCED SKILLS (17) ===
+      // === CURRENT SYNCED SKILLS (2) ===
       const CURRENT_SKILLS = [
-        {
-          id: "SK-01",
-          cat: "skills",
-          title: "tiktok-workflow (CapCut ป้ายยาหลัก • อัปเดตล่าสุด)",
-          desc: "ตัดคลิป CapCut 9:16 60fps • Safe Zone ≤860px (Hook 28/0.88 • Key Points 17/0.90) • ซับสั้น 2–3 คำตรงเสียง Whisper • ดึงสเปกจริงจากลิงก์สินค้าได้ • Mode A รอพากย์ / Mode B พูดเอง",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">CAPCUT • UPDATED</span><div class="sk-big">tiktok-workflow</div><div class="sk-sub">Safe Zone ไม่ล้นเฟรม • ซับสั้น 2–3 คำ • ดึงสเปกจากลิงก์</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-01B",
-          cat: "skills",
-          title: "tiktok-workflow Mode B v2 (เวอร์ชันทดลอง • กำลังพัฒนา)",
-          desc: "เวอร์ชันทดลองต่อยอดจาก Mode B • ตัดเดดแอร์/ช่วงเงียบ ≥0.25s ถี่กระชับ • ลด \"นะครับ\" พอดีๆ ไม่ตัดหมดจนอึดอัด • ซูมเคิร์ฟ FreeCurveInOut (1.00x–1.17x) แทร็กใบหน้า/สินค้า • Auto Retouch (Whitening 25/Even 50) • ตรวจมุมมองคนดูจริง",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill" style="background:rgba(245,158,11,0.22);color:#fcd34d;border-color:rgba(245,158,11,0.45)">🧪 EXPERIMENTAL • กำลังพัฒนา</span><div class="sk-big">tiktok-workflow v2</div><div class="sk-sub">ไร้เดดแอร์ • ซูมเคิร์ฟแทร็กหน้า • Auto Retouch</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-02",
-          cat: "skills",
-          title: "kinetic-talking-head (CapCut พูดหน้ากล้องพลังสูง)",
-          desc: "จัมป์คัตกระชับ สลับซูม 1.0x / 1.22x + แถบเหลือง #FFE600 ตัวดำ + การ์ด PiP B-Roll ทับคนพูด (สไตล์โปรเจกต์ 1214-4)",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill" style="background:rgba(250,204,21,0.2);color:#fde047;border-color:rgba(250,204,21,0.4)">CAPCUT • HIGH ENERGY</span><div class="sk-big">kinetic-talking-head</div><div class="sk-sub">ซูมสลับ 1.0x/1.22x • กรอบเหลือง • PiP B-Roll</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-03",
-          cat: "skills",
-          title: "capcut-edit (CapCut แต่งคลิปสไตล์ส่วนตัว)",
-          desc: "ตัดต่อ ใส่ฟิลเตอร์ รีทัชผิว และ Vignette ลงโปรเจกต์ CapCut macOS โดยตรงพร้อมตรวจไฟล์ดราฟต์",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">CAPCUT • PERSONAL</span><div class="sk-big">capcut-edit</div><div class="sk-sub">คัต + ฟิลเตอร์ + รีทัช + Vignette</div></div>',
-          animate: () => gsap.timeline()
-        },
         {
           id: "SK-00",
           cat: "skills",
+          tag: "Minecraft 3D",
           title: "minecraftv1 — Ultra-Shader 3D Blocky Cinema (BSL 60fps)",
           desc: "แม่แบบ Minecraft 3D แนวตั้งแสงเงาระดับ BSL Shaders: เงา 4K, น้ำสะท้อน PMREM, ตะเกียงไฟจริง, HDR UnrealBloom, ตัวเอก Mode H v2 นูน 3D (ตัวอย่างคลิปจริง: บ้าน 10 ชม. vs ครีเปอร์)",
           stageClass: "skill-stage",
@@ -3940,109 +3608,11 @@
         {
           id: "SK-00B",
           cat: "skills",
+          tag: "Cover 9:16",
           title: "minecraftv1-cover — ปก 3D ไวรัลหน้า For You (9:16 Kids CTR)",
           desc: "แม่แบบทำปก 9:16 ไวรัลจากฉาก 3D จริงในคลิป: จัดมุมกล้องไม่บังหน้า, พาดหัว Kanit 3D นูน, หัวใจ Hardcore พิกเซลแท้, ป้าย+ลูกศรชี้จุดพีก และเว้น TikTok For You Safe Zone ครบ (ส่ง 2 เวอร์ชัน A/B + ภาพ Clean)",
           stageClass: "skill-stage",
           html: '<div style="position:relative;width:100%;height:100%;background:radial-gradient(circle at 50% 45%,#132241 0%,#070B14 100%);overflow:hidden;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px;"><img src="media/minecraftv1_cover_creeper.jpg" alt="ปกไวรัล บ้าน 10 ชม." style="height:100%;width:auto;max-width:48%;object-fit:cover;border-radius:8px;border:2px solid rgba(250,204,21,0.75);box-shadow:0 8px 20px rgba(0,0,0,0.6);" /><img src="media/minecraftv1_cover_chicken.jpg" alt="ปกไวรัล รอดมังกร 100 วัน" style="height:100%;width:auto;max-width:48%;object-fit:cover;border-radius:8px;border:2px solid rgba(56,189,248,0.75);box-shadow:0 8px 20px rgba(0,0,0,0.6);" /><span class="sk-pill" style="position:absolute;top:8px;left:8px;background:rgba(7,11,20,0.86);border-color:#38bdf8;color:#7dd3fc;">NEW • COVER 9:16 VIRAL</span></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-04",
-          cat: "skills",
-          title: "tiktok-team (ทีม Affiliate 7 คน + จอตัดต่อสด)",
-          desc: "รันทีม 7 คน (ซี มายด์ ชาร์ป ใบเตย ต้น พาฝัน ปุกกี้) ทำ .srt, ตัดต่อ, ซับไทย 1–2 คำตรงเสียง, แคปชั่น และจอตัดต่อ",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">7-AGENT TEAM</span><div class="sk-big">tiktok-team</div><div class="sk-sub">.SRT • ซับ 1–2 คำ • แคปชั่น • จอตัดต่อ</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-05",
-          cat: "skills",
-          title: "shopee100ai (Shopee Affiliate 60fps 10 โหมด + minecraftv1)",
-          desc: "HyperFrames + GSAP 60fps ครบ 10 โหมด: Standard 14-Style, Doc/Vox, Voxel 3D, Pixel-Art, Noir, Cinematic, YouTube 16:9, 3D Warm Thai Diorama และ minecraftv1 Ultra-Shader",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">HYPERFRAMES • 10 MODES</span><div class="sk-big">shopee100ai</div><div class="sk-sub">Standard • Vox • Voxel • Pixel • Diorama • minecraftv1</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-06",
-          cat: "skills",
-          title: "ai100dohype (Talking-Head & AI Explainer 60fps)",
-          desc: "คลิป 60fps 9:16 ตัดพูดกระชับ -14 LUFS + แบ่งจอ Face-Measured + 7 ซีนโมชัน (Timeline UI, Camcorder HUD, Green Grid 3 Cards, CTA)",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">HYPERFRAMES + GSAP</span><div class="sk-big">ai100dohype</div><div class="sk-sub">60fps • 7 Signature Scenes • Rising Blur-In</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-07",
-          cat: "skills",
-          title: "product-motion-styles (4 สไตล์โมชันสินค้า)",
-          desc: "เปลี่ยนรูปสินค้าและสเปกเป็นรีล 9:16 4 สไตล์: Dark Glass Bento, Editorial Magazine, Kinetic Typography, Interactive UI",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">4 PRODUCT STYLES</span><div class="sk-big">product-motion-styles</div><div class="sk-sub">Bento • Editorial • Kinetic Type • Interactive UI</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-08",
-          cat: "skills",
-          title: "explainer-video (132+ สไตล์ YouTube 3D & Canvas)",
-          desc: "จำลองสไตล์ Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO ฯลฯ ด้วย Three.js + Canvas ล้วน $0 AI Cost",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill" style="background:rgba(56,189,248,0.2);color:#7dd3fc;border-color:rgba(56,189,248,0.4)">THREE.JS • 132 TEMPLATES</span><div class="sk-big">explainer-video</div><div class="sk-sub">ดูภาพการ์ด + Live Demo ได้ในแท็บ วิดีโอ 132 แบบ</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-09",
-          cat: "skills",
-          title: "vox (คอลลาจกระดาษสารคดีจากภาพถ่าย 1 ใบ)",
-          desc: "ไดคัตภาพถ่ายจริงพิมพ์ลาย Halftone ขอบกระดาษขาว + กระดาษฉีก + Stop-Motion + ซูมกล้องช้าๆ เรนเดอร์เป็น MP4",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">PHOTO → DOCUMENTARY</span><div class="sk-big">vox</div><div class="sk-sub">Halftone Paper Collage • Stop-Motion MP4</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-10",
-          cat: "skills",
-          title: "animate (แอนิเมชันโค้ดไฟล์เดียว + ซาวด์สกอร์)",
-          desc: "สร้างแอนิเมชัน Cut Paper, Crosshatch Ink, Riso Print, Sketchbook, Manim, Pixel Art, Isometric Line Art พร้อมดนตรีสังเคราะห์",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">PROCEDURAL CANVAS</span><div class="sk-big">animate</div><div class="sk-sub">7 Built-in Looks + แกะสไตล์จาก Reference</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-11",
-          cat: "skills",
-          title: "animated-infographic & chart-animation",
-          desc: "เปลี่ยนตัวเลข สถิติ หรือไฟล์ CSV เป็นอินโฟกราฟิกเคลื่อนไหว ตัวเลขวิ่ง และ Bar Chart Race",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">DATA MOTION</span><div class="sk-big">Infographic &amp; Charts</div><div class="sk-sub">CSV → Bar Chart Race • Counters • Icons</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-12",
-          cat: "skills",
-          title: "ghost-editor (AI ตัดคลิปพูดหน้ากล้องอัตโนมัติ)",
-          desc: "โยนคลิปพูดหน้ากล้องดิบจากมือถือ แปลงเป็นรีลแนวตั้ง 1080×1920 พร้อมลง TikTok / IG / Shorts อัตโนมัติ",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">AUTO TALKING-HEAD</span><div class="sk-big">ghost-editor</div><div class="sk-sub">Raw Phone Take → Finished 9:16 Reel</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-13",
-          cat: "skills",
-          title: "editing / short-editing / broll / clips / short-translate",
-          desc: "ชุดสตูดิโอครบวงจร: ค้นหาคลัง B-Roll ส่วนตัว, ตัดคลิปยาวเป็นชอร์ต, ตัด YouTube, และพากย์ข้ามภาษาด้วยเสียงโคลน ElevenLabs",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">FULL STUDIO SUITE</span><div class="sk-big">editing + broll + clips</div><div class="sk-sub">B-Roll Library • Long→Shorts • Voice Clone Dub</div></div>',
-          animate: () => gsap.timeline()
-        },
-        {
-          id: "SK-14",
-          cat: "skills",
-          title: "publish & zernio-publish (โพสต์/ตั้งเวลา 3 แพลตฟอร์ม)",
-          desc: "เช็กสเปกไฟล์ ทำปก เขียนแคปชั่นและชื่อคลิป YouTube แล้วโพสต์หรือตั้งเวลาลง TikTok / IG Reels / YouTube Shorts",
-          stageClass: "skill-stage",
-          html: '<div class="sk-card-viz"><span class="sk-pill">DISTRIBUTION</span><div class="sk-big">publish / zernio</div><div class="sk-sub">TikTok • Instagram Reels • YouTube Shorts</div></div>',
           animate: () => gsap.timeline()
         }
       ];
@@ -4052,7 +3622,6 @@
       const SHOP_PRESET = ["TXT-01", "TXT-07", "SHOP-01", "SHOP-02", "SHOP-04", "SHOP-05", "SHOP-09", "CARD-10", "CARD-13", "TRN-01", "CAM-01", "LOOK-01", "SFX-01", "BGM-02"];
       const FUSION_PRESET = ["TXT-01", "TXT-07", "TRN-06", "CARD-05", "CARD-08", "CARD-20", "CARD-21", "CARD-10", "CARD-06", "CARD-15", "CARD-07", "CARD-03", "CARD-13", "CARD-17", "CARD-09", "CARD-24", "CAM-01", "CAM-03", "CAM-04", "SFX-01", "BGM-01"];
       const HYBRID_PRESET = ["RVM-01", "RVM-02", "3D-01", "3D-02", "GHOST-01", "GHOST-09", "GHOST-12", "IART-02", "IART-04", "HUMAN-02", "TXT-01", "CAM-01", "SFX-01", "BGM-02"];
-      const CHAR_PRESET = ["CHAR-01", "CHAR-02", "CHAR-03", "CHAR-07", "CHAR-10", "WEB-02", "WEB-08", "WEB-15", "WEB-18", "FONT-01", "KIT-07", "KIT-10", "KIT-17"];
       const ENGINE_PRESET = ["ENG-01", "ENG-03", "ENG-05", "ENG-06", "ENG-07", "ENG-09", "ENG-11", "ENG-12", "ENG-13", "ENG-14", "ENG-15", "ENG-16", "ENG-17", "ENG-18"];
       const VIRAL_PRESET = ["VIR-01", "VIR-02", "VIR-03", "VIR-05", "VIR-08", "VIR-09", "VIR-11", "VIR-14", "VIR-19", "VIR-20", "SHOP-02", "SHOP-09"];
       const DOC_PRESET = ["DOC-01", "DOC-02", "DOC-03", "DOC-04", "DOC-06", "DOC-08", "DOC-09", "DOC-10", "DOC-13", "DOC-15", "DOC-16", "ENG-09"];
@@ -4069,7 +3638,7 @@
         explainer: ["explainer"],
         sales: ["shop", "viral", "card", "txt"],
         uikits: ["uilayouts", "smoothui", "saas", "web"],
-        creative: ["doc", "retro", "mimic", "char", "iart", "ghost", "three"],
+        creative: ["doc", "retro", "mimic", "iart", "ghost", "three"],
         all: null
       };
       let searchTerm = "";
@@ -4122,7 +3691,7 @@
             <div class="mbody">
               <div class="mhead">
                 <div class="mtitle">${item.title}</div>
-                <div class="mtag">${item.tag}</div>
+                ${item.tag ? `<div class="mtag">${item.tag}</div>` : ""}
               </div>
               <div class="mdesc">${item.desc}</div>
             </div>
@@ -4244,11 +3813,16 @@
       // Note input
       noteInput.addEventListener("input", updateDrawer);
 
-      // Auto-sync tab counts
+      // Auto-sync tab & simple-bar counts
       document.querySelectorAll("#tabs .tab").forEach((tab) => {
         const cat = tab.dataset.cat;
         const count = cat === "all" ? ITEMS.length : ITEMS.filter((i) => i.cat === cat).length;
         tab.textContent = tab.textContent.replace(/\(\d+\)/, `(${count})`);
+      });
+      document.querySelectorAll("#simple-bar .simple-btn").forEach((btn) => {
+        const g = btn.dataset.group;
+        if (g === "all") btn.textContent = btn.textContent.replace(/\(\d+\)/, `(${ITEMS.length})`);
+        else if (g === "skills") btn.textContent = btn.textContent.replace(/\(\d+\)/, `(${ITEMS.filter((i) => i.cat === "skills").length})`);
       });
 
       document.getElementById("btn-clear").addEventListener("click", () => {
